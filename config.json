@@ -1,0 +1,31 @@
+{
+  "negocio": {
+    "nombre": "Ferretería Don José",
+    "direccion": "Av. San Martín 1234, Berazategui, Buenos Aires",
+    "maps_url": "https://maps.google.com/?q=Av.+San+Martín+1234+Berazategui",
+    "telefono": "+54 11 4256-7890",
+    "email": "contacto@ferreteriadonjose.com.ar",
+    "horarios": {
+      "lunes_viernes": "08:00 a 18:00",
+      "sabado": "08:00 a 13:00",
+      "domingo": "Cerrado"
+    }
+  },
+  "mensajes": {
+    "bienvenida": "👋 ¡Hola! Bienvenido/a a *{nombre}*.\n\nSoy el asistente automático. ¿En qué te puedo ayudar?\n\n{menu}",
+    "no_entiendo": "Lo siento, no entendí tu mensaje 😅\n\nElegí una opción del menú:\n\n{menu}",
+    "despedida": "¡Hasta luego! 👋 Si necesitás algo más, escribinos cuando quieras.",
+    "menu": "1️⃣  Horarios de atención\n2️⃣  Consultar precios\n3️⃣  Cómo llegar\n4️⃣  Datos de contacto\n\n0️⃣  Salir"
+  },
+  "precios": {
+    "info": "💰 Para consultar precios podés:\n\n• Escribirnos directamente y te respondemos a la brevedad\n• Visitarnos en el local\n• Llamarnos al {telefono}\n\nTenemos más de 5.000 productos en stock 🔧"
+  },
+  "palabras_clave": {
+    "saludo":    ["hola", "buenas", "buen dia", "buenos dias", "buenas tardes", "buenas noches", "hi", "hey"],
+    "horarios":  ["horario", "horarios", "cuando abren", "atienden", "abierto", "cerrado", "hora"],
+    "precios":   ["precio", "precios", "cuanto sale", "cuanto cuesta", "costo", "valor", "plata"],
+    "ubicacion": ["ubicacion", "donde estan", "direccion", "como llegar", "mapa", "donde queda"],
+    "contacto":  ["contacto", "telefono", "email", "mail", "llamar", "escribir"],
+    "despedida": ["chau", "adios", "hasta luego", "gracias", "ok gracias", "listo"]
+  }
+}
