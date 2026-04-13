@@ -39,9 +39,11 @@ def modo_whatsapp():
     try:
         from bot import iniciar_bot
         iniciar_bot()
-    except ImportError:
-        print("\n  ERROR: whatsapp-web-py no está instalado.")
-        print("  Instalalo con:  pip install whatsapp-web-py\n")
+    except ImportError as e:
+        print(f"\n  ERROR de importación: {e}\n")
+        sys.exit(1)
+    except Exception as e:
+        print(f"\n  ERROR inesperado: {e}\n")
         sys.exit(1)
 
 
@@ -60,6 +62,6 @@ if __name__ == "__main__":
         modo_logs()
     else:
         print("\n  Uso:")
-        print("    python main.py demo       ← probar en terminal (sin WhatsApp)")
-        print("    python main.py whatsapp   ← conectar WhatsApp real via QR")
-        print("    python main.py logs       ← ver últimas conversaciones\n")
+        print("    python main.py demo       <- probar en terminal (sin WhatsApp)")
+        print("    python main.py whatsapp   <- conectar WhatsApp real via QR")
+        print("    python main.py logs       <- ver ultimas conversaciones\n")

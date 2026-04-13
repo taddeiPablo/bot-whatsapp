@@ -1,5 +1,5 @@
 import time
-from whatsapp_web_py import WhatsApp
+from whatsapp import WhatsApp
 from respuestas import generar_respuesta
 from logger import registrar
 
